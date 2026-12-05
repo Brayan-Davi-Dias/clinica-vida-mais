@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block titulo %}Consultas{% endblock %}{% block conteudo %}
+<h1>Consultas</h1><div class="card"><table><tr><th>Data</th><th>Hora</th><th>Paciente</th><th>Médico</th><th>Especialidade</th><th>Status</th></tr>
+{% for c in consultas %}<tr><td>{{ c.data }}</td><td>{{ c.hora }}</td><td>{{ c.paciente }}</td><td>{{ c.medico }}</td><td>{{ c.especialidade }}</td><td><span class="tag">{{ c.status }}</span></td></tr>{% endfor %}</table></div>{% endblock %}

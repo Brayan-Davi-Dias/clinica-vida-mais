@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block titulo %}Prontuário{% endblock %}{% block conteudo %}
+<h1>Prontuário — {{ paciente.nome }}</h1>
+<div class="card"><p><b>Convênio:</b> {{ paciente.convenio }} · <b>Telefone:</b> {{ paciente.telefone }} · <b>Nascimento:</b> {{ paciente.data_nascimento }}</p></div>
+<div class="card"><h2>Registros</h2>{% for r in prontuarios %}<p><b>{{ r.data }}</b> — {{ r.medico_nome }}<br>Queixa: {{ r.queixa }}<br>Diagnóstico: {{ r.diagnostico }}<br>Prescrição: {{ r.prescricao }}</p><hr>{% else %}<p>Nenhum registro ainda.</p>{% endfor %}</div>{% endblock %}

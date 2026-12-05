@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Vida+ — Demonstração</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="banner">Demonstração visual — sem backend. Os dados são fictícios e ficam só no seu navegador.</div>
+<header class="topo"><div><b style="font-size:22px">Clínica Vida+</b><br><small>Saúde com cuidado e organização</small></div>
+<nav id="menu" style="display:none"><button data-aba="painel" class="ativo">Painel</button><button data-aba="agenda">Agenda</button><button data-aba="pacientes">Pacientes</button><button data-aba="consultas">Consultas</button><button data-aba="medicos">Médicos</button><button id="btn-sair">Sair</button></nav></header>
+<main class="container">
+<section id="tela-login" class="card"><h1>Entrar na demonstração</h1><p>Escolha um perfil — não precisa de senha, é só uma simulação.</p>
+<div class="perfis"><button data-perfil="Admin — Administrador">Admin</button><button data-perfil="Recepção — Ana">Recepção</button><button data-perfil="Médica — Dra. Sofia Mendes">Dra. Sofia (médica)</button></div>
+<p><small>O sistema real roda em Flask, com login, banco de dados e níveis de acesso. Esta página é só a parte visual.</small></p></section>
+<section id="tela-app" style="display:none"><h2 id="boas-vindas"></h2>
+<div id="aba-painel"><div class="grid" id="metricas"></div><div class="card"><h3>Próximas consultas</h3><div id="proximas"></div></div></div>
+<div id="aba-agenda" style="display:none"><div class="card"><h3>Agenda de hoje</h3><div id="agenda"></div></div></div>
+<div id="aba-pacientes" style="display:none"><div class="card"><h3>Pacientes</h3><div id="lista-pacientes"></div></div></div>
+<div id="aba-consultas" style="display:none"><div class="card"><h3>Consultas</h3><div id="lista-consultas"></div></div></div>
+<div id="aba-medicos" style="display:none"><div class="card"><h3>Médicos</h3><div id="lista-medicos"></div></div></div>
+</section></main><script src="app.js"></script></body></html>

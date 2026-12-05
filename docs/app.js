@@ -23,8 +23,8 @@ const consultas = [
   {hora: '16:00', paciente: 'Lucia Ferreira', medico: 'Dra. Beatriz Almeida', esp: 'Dermatologia', status: 'agendada'},
 ];
 function tabela(linhas, cols) {
-  return '<table><tr>' + cols.map(c => '<th>' + c + '</th>').join('') + '</tr>' +
-    linhas.map(l => '<tr>' + l.map(v => '<td>' + v + '</td>').join('') + '</tr>').join('') + '</table>';
+  return '<div class="tabela"><table><tr>' + cols.map(c => '<th>' + c + '</th>').join('') + '</tr>' +
+    linhas.map(l => '<tr>' + l.map(v => '<td>' + v + '</td>').join('') + '</tr>').join('') + '</table></div>';
 }
 document.querySelectorAll('[data-perfil]').forEach(b => b.addEventListener('click', () => {
   document.getElementById('tela-login').style.display = 'none';

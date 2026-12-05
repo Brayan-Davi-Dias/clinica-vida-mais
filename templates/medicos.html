@@ -1,3 +1,3 @@
 {% extends "base.html" %}{% block titulo %}Médicos{% endblock %}{% block conteudo %}
-<h1>Médicos</h1><div class="card"><table><tr><th>Nome</th><th>Especialidade</th><th>CRM</th><th>Telefone</th></tr>
-{% for m in medicos %}<tr><td>{{ m.nome }}</td><td>{{ m.especialidade }}</td><td>{{ m.crm }}</td><td>{{ m.telefone }}</td></tr>{% endfor %}</table></div>{% endblock %}
+<h1>Médicos</h1><div class="card"><div class="tabela"><table><tr><th>Nome</th><th>Especialidade</th><th>CRM</th><th>Telefone</th></tr>
+{% for m in medicos %}<tr><td>{{ m.nome }}</td><td>{{ m.especialidade }}</td><td>{{ m.crm }}</td><td>{{ m.telefone }}</td></tr>{% endfor %}</table></div></div>{% endblock %}
